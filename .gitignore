@@ -1,0 +1,22 @@
+# Local semester scans, reports, manifests, and historical archives (KVKK / private data)
+/terms/
+/Archive/
+
+# Department course workbooks, student gradebooks, and institution-specific templates
+/templates/
+/*.xlsx
+/*.xls
+/*.csv
+
+# Temporary Office lock files
+~$*
+*.tmp
+
+# Python, MATLAB, editor, and OS artifacts
+__pycache__/
+*.py[cod]
+*.asv
+*.m~
+/.vscode/
+.DS_Store
+Thumbs.db
