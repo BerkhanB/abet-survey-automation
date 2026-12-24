@@ -1,0 +1,51 @@
+# Synthetic course catalog example (YAML format)
+# Run: python src/generate_optical_surveys.py --catalog examples/catalogs/yaml/courses.yaml --all --institution "EXAMPLE UNIVERSITY"
+
+ME101:
+  title: "Introduction to Mechanical Engineering"
+  active: true
+  sos: [1, 2]
+  clos:
+    1: "Identify and formulate fundamental engineering problems using physical laws and mathematical models."
+    2: "Apply basic design thinking to propose feasible mechanical engineering solutions."
+    3: "Interpret engineering drawings, units, and technical measurements accurately."
+
+ME201:
+  title: "Engineering Statics and Design"
+  active: true
+  sos: [1, 3, 7]
+  clos:
+    1: "Construct free-body diagrams and apply equilibrium equations to rigid bodies."
+    2: "Analyze internal forces in trusses, frames, and beams under static loading."
+    3: "Present structural analysis calculations clearly in written and graphical form."
+    4: "Independently research standard engineering codes and material tables to guide design choices."
+
+ME301:
+  title: "Engineering Thermodynamics"
+  active: true
+  sos: [1, 2, 6]
+  clos:
+    1: "Apply mass and energy conservation laws to closed and open thermodynamic systems."
+    2: "Evaluate thermodynamic properties using property tables and equations of state."
+    3: "Analyze power and refrigeration cycles using entropy and the second law."
+    4: "Interpret experimental thermal measurements and compare them with theoretical models."
+
+ME501:
+  title: "Advanced Engineering Analysis"
+  active: true
+  sos: [1, 2, 4, 7]
+  clos:
+    1: "Formulate and solve linear systems using vector spaces and eigenvalue analysis."
+    2: "Determine analytical and transform solutions to ordinary and partial differential equations."
+    3: "Review relevant literature to select appropriate analytical modeling methods."
+    4: "Communicate mathematical derivations and modeling results clearly in technical reports."
+
+ME601:
+  title: "Advanced Computational Mechanics"
+  active: true
+  sos: [1, 3, 4, 6]
+  clos:
+    1: "Formulate variational principles for continuum and structural mechanics problems."
+    2: "Implement and verify finite element formulations for linear and nonlinear systems."
+    3: "Conduct independent numerical investigations and evaluate convergence and error bounds."
+    4: "Critically assess computational results against benchmark solutions and literature."

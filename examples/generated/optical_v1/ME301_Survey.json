@@ -1,0 +1,406 @@
+{
+  "course": "ME301",
+  "page_mm": {
+    "width": 210,
+    "height": 297
+  },
+  "programs": [
+    "BSc"
+  ],
+  "default_program": "BSc",
+  "marker_reference": "bounding_box_center",
+  "reading_area_mm": {
+    "left_mm": 156.8,
+    "top_mm": 62.064377061631944,
+    "right_mm": 191.2,
+    "bottom_mm": 148.1354757921007
+  },
+  "markers": [
+    {
+      "corner": "top_left",
+      "shape": "square",
+      "page": 1,
+      "x_mm": 10.0,
+      "y_mm": 10.0,
+      "size_mm": 4.0
+    },
+    {
+      "corner": "top_right",
+      "shape": "circle",
+      "page": 1,
+      "x_mm": 200.0,
+      "y_mm": 10.0,
+      "size_mm": 4.0
+    },
+    {
+      "corner": "bottom_left",
+      "shape": "triangle",
+      "page": 1,
+      "x_mm": 10.0,
+      "y_mm": 287.0,
+      "size_mm": 4.0
+    },
+    {
+      "corner": "bottom_right",
+      "shape": "square",
+      "page": 1,
+      "x_mm": 200.0,
+      "y_mm": 287.0,
+      "size_mm": 4.0
+    }
+  ],
+  "bubbles": [
+    {
+      "item": "CLO1",
+      "value": 4,
+      "programs": [
+        "BSc"
+      ],
+      "page": 1,
+      "x_mm": 159.0,
+      "y_mm": 64.26437706163195,
+      "radius_mm": 1.7
+    },
+    {
+      "item": "CLO1",
+      "value": 3,
+      "programs": [
+        "BSc"
+      ],
+      "page": 1,
+      "x_mm": 169.0,
+      "y_mm": 64.26437706163195,
+      "radius_mm": 1.7
+    },
+    {
+      "item": "CLO1",
+      "value": 2,
+      "programs": [
+        "BSc"
+      ],
+      "page": 1,
+      "x_mm": 179.0,
+      "y_mm": 64.26437706163195,
+      "radius_mm": 1.7
+    },
+    {
+      "item": "CLO1",
+      "value": 1,
+      "programs": [
+        "BSc"
+      ],
+      "page": 1,
+      "x_mm": 189.0,
+      "y_mm": 64.26437706163195,
+      "radius_mm": 1.7
+    },
+    {
+      "item": "CLO2",
+      "value": 4,
+      "programs": [
+        "BSc"
+      ],
+      "page": 1,
+      "x_mm": 159.0,
+      "y_mm": 73.54205594618055,
+      "radius_mm": 1.7
+    },
+    {
+      "item": "CLO2",
+      "value": 3,
+      "programs": [
+        "BSc"
+      ],
+      "page": 1,
+      "x_mm": 169.0,
+      "y_mm": 73.54205594618055,
+      "radius_mm": 1.7
+    },
+    {
+      "item": "CLO2",
+      "value": 2,
+      "programs": [
+        "BSc"
+      ],
+      "page": 1,
+      "x_mm": 179.0,
+      "y_mm": 73.54205594618055,
+      "radius_mm": 1.7
+    },
+    {
+      "item": "CLO2",
+      "value": 1,
+      "programs": [
+        "BSc"
+      ],
+      "page": 1,
+      "x_mm": 189.0,
+      "y_mm": 73.54205594618055,
+      "radius_mm": 1.7
+    },
+    {
+      "item": "CLO3",
+      "value": 4,
+      "programs": [
+        "BSc"
+      ],
+      "page": 1,
+      "x_mm": 159.0,
+      "y_mm": 81.53089538845487,
+      "radius_mm": 1.7
+    },
+    {
+      "item": "CLO3",
+      "value": 3,
+      "programs": [
+        "BSc"
+      ],
+      "page": 1,
+      "x_mm": 169.0,
+      "y_mm": 81.53089538845487,
+      "radius_mm": 1.7
+    },
+    {
+      "item": "CLO3",
+      "value": 2,
+      "programs": [
+        "BSc"
+      ],
+      "page": 1,
+      "x_mm": 179.0,
+      "y_mm": 81.53089538845487,
+      "radius_mm": 1.7
+    },
+    {
+      "item": "CLO3",
+      "value": 1,
+      "programs": [
+        "BSc"
+      ],
+      "page": 1,
+      "x_mm": 189.0,
+      "y_mm": 81.53089538845487,
+      "radius_mm": 1.7
+    },
+    {
+      "item": "CLO4",
+      "value": 4,
+      "programs": [
+        "BSc"
+      ],
+      "page": 1,
+      "x_mm": 159.0,
+      "y_mm": 89.51973483072916,
+      "radius_mm": 1.7
+    },
+    {
+      "item": "CLO4",
+      "value": 3,
+      "programs": [
+        "BSc"
+      ],
+      "page": 1,
+      "x_mm": 169.0,
+      "y_mm": 89.51973483072916,
+      "radius_mm": 1.7
+    },
+    {
+      "item": "CLO4",
+      "value": 2,
+      "programs": [
+        "BSc"
+      ],
+      "page": 1,
+      "x_mm": 179.0,
+      "y_mm": 89.51973483072916,
+      "radius_mm": 1.7
+    },
+    {
+      "item": "CLO4",
+      "value": 1,
+      "programs": [
+        "BSc"
+      ],
+      "page": 1,
+      "x_mm": 189.0,
+      "y_mm": 89.51973483072916,
+      "radius_mm": 1.7
+    },
+    {
+      "item": "SO1",
+      "value": 4,
+      "programs": [
+        "BSc"
+      ],
+      "page": 1,
+      "x_mm": 159.0,
+      "y_mm": 107.87115340711806,
+      "radius_mm": 1.7
+    },
+    {
+      "item": "SO1",
+      "value": 3,
+      "programs": [
+        "BSc"
+      ],
+      "page": 1,
+      "x_mm": 169.0,
+      "y_mm": 107.87115340711806,
+      "radius_mm": 1.7
+    },
+    {
+      "item": "SO1",
+      "value": 2,
+      "programs": [
+        "BSc"
+      ],
+      "page": 1,
+      "x_mm": 179.0,
+      "y_mm": 107.87115340711806,
+      "radius_mm": 1.7
+    },
+    {
+      "item": "SO1",
+      "value": 1,
+      "programs": [
+        "BSc"
+      ],
+      "page": 1,
+      "x_mm": 189.0,
+      "y_mm": 107.87115340711806,
+      "radius_mm": 1.7
+    },
+    {
+      "item": "SO2",
+      "value": 4,
+      "programs": [
+        "BSc"
+      ],
+      "page": 1,
+      "x_mm": 159.0,
+      "y_mm": 118.94999229058159,
+      "radius_mm": 1.7
+    },
+    {
+      "item": "SO2",
+      "value": 3,
+      "programs": [
+        "BSc"
+      ],
+      "page": 1,
+      "x_mm": 169.0,
+      "y_mm": 118.94999229058159,
+      "radius_mm": 1.7
+    },
+    {
+      "item": "SO2",
+      "value": 2,
+      "programs": [
+        "BSc"
+      ],
+      "page": 1,
+      "x_mm": 179.0,
+      "y_mm": 118.94999229058159,
+      "radius_mm": 1.7
+    },
+    {
+      "item": "SO2",
+      "value": 1,
+      "programs": [
+        "BSc"
+      ],
+      "page": 1,
+      "x_mm": 189.0,
+      "y_mm": 118.94999229058159,
+      "radius_mm": 1.7
+    },
+    {
+      "item": "SO6",
+      "value": 4,
+      "programs": [
+        "BSc"
+      ],
+      "page": 1,
+      "x_mm": 159.0,
+      "y_mm": 130.02883117404514,
+      "radius_mm": 1.7
+    },
+    {
+      "item": "SO6",
+      "value": 3,
+      "programs": [
+        "BSc"
+      ],
+      "page": 1,
+      "x_mm": 169.0,
+      "y_mm": 130.02883117404514,
+      "radius_mm": 1.7
+    },
+    {
+      "item": "SO6",
+      "value": 2,
+      "programs": [
+        "BSc"
+      ],
+      "page": 1,
+      "x_mm": 179.0,
+      "y_mm": 130.02883117404514,
+      "radius_mm": 1.7
+    },
+    {
+      "item": "SO6",
+      "value": 1,
+      "programs": [
+        "BSc"
+      ],
+      "page": 1,
+      "x_mm": 189.0,
+      "y_mm": 130.02883117404514,
+      "radius_mm": 1.7
+    },
+    {
+      "item": "attendance",
+      "value": "0–25%",
+      "programs": [
+        "BSc"
+      ],
+      "page": 1,
+      "x_mm": 159.0,
+      "y_mm": 145.9354757921007,
+      "radius_mm": 1.7
+    },
+    {
+      "item": "attendance",
+      "value": "25–50%",
+      "programs": [
+        "BSc"
+      ],
+      "page": 1,
+      "x_mm": 169.0,
+      "y_mm": 145.9354757921007,
+      "radius_mm": 1.7
+    },
+    {
+      "item": "attendance",
+      "value": "50–75%",
+      "programs": [
+        "BSc"
+      ],
+      "page": 1,
+      "x_mm": 179.0,
+      "y_mm": 145.9354757921007,
+      "radius_mm": 1.7
+    },
+    {
+      "item": "attendance",
+      "value": "75–100%",
+      "programs": [
+        "BSc"
+      ],
+      "page": 1,
+      "x_mm": 189.0,
+      "y_mm": 145.9354757921007,
+      "radius_mm": 1.7
+    }
+  ]
+}

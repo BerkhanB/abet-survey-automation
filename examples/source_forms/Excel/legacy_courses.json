@@ -1,0 +1,16 @@
+{
+  "ME301": {
+    "title": "Engineering Thermodynamics",
+    "clos": {
+      "1": "Apply mass and energy conservation laws to closed and open thermodynamic systems.",
+      "2": "Evaluate thermodynamic properties using property tables and equations of state.",
+      "3": "Analyze power and refrigeration cycles using entropy and the second law.",
+      "4": "Interpret experimental thermal measurements and compare them with theoretical models."
+    },
+    "sos": {
+      "1": "Have an ability to identify, formulate, and solve complex engineering problems by applying principles of engineering, science, and mathematics",
+      "2": "Have an ability to apply engineering design to produce solutions that meet specified needs with consideration of public health, safety, and welfare, as well as global, cultural, social, environmental, and economic factors",
+      "6": "Have an ability to develop and conduct appropriate experimentation, analyze and interpret data, and use engineering judgment to draw conclusions"
+    }
+  }
+}

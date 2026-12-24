@@ -1,0 +1,637 @@
+{
+  "course": "ME501",
+  "page_mm": {
+    "width": 210,
+    "height": 297
+  },
+  "programs": [
+    "BSc",
+    "MS",
+    "PhD"
+  ],
+  "default_program": null,
+  "marker_reference": "bounding_box_center",
+  "reading_area_mm": {
+    "left_mm": 154.71666666666667,
+    "top_mm": 47.202159255642364,
+    "right_mm": 191.2,
+    "bottom_mm": 201.97779243706597
+  },
+  "markers": [
+    {
+      "corner": "top_left",
+      "shape": "square",
+      "page": 1,
+      "x_mm": 10.0,
+      "y_mm": 10.0,
+      "size_mm": 4.0
+    },
+    {
+      "corner": "top_right",
+      "shape": "circle",
+      "page": 1,
+      "x_mm": 200.0,
+      "y_mm": 10.0,
+      "size_mm": 4.0
+    },
+    {
+      "corner": "bottom_left",
+      "shape": "triangle",
+      "page": 1,
+      "x_mm": 10.0,
+      "y_mm": 287.0,
+      "size_mm": 4.0
+    },
+    {
+      "corner": "bottom_right",
+      "shape": "square",
+      "page": 1,
+      "x_mm": 200.0,
+      "y_mm": 287.0,
+      "size_mm": 4.0
+    }
+  ],
+  "bubbles": [
+    {
+      "item": "program",
+      "value": "BSc",
+      "programs": [
+        "BSc"
+      ],
+      "page": 1,
+      "x_mm": 156.91666666666666,
+      "y_mm": 49.40215925564237,
+      "radius_mm": 1.7
+    },
+    {
+      "item": "program",
+      "value": "MS",
+      "programs": [
+        "MS"
+      ],
+      "page": 1,
+      "x_mm": 170.25,
+      "y_mm": 49.40215925564237,
+      "radius_mm": 1.7
+    },
+    {
+      "item": "program",
+      "value": "PhD",
+      "programs": [
+        "PhD"
+      ],
+      "page": 1,
+      "x_mm": 183.58333333333334,
+      "y_mm": 49.40215925564237,
+      "radius_mm": 1.7
+    },
+    {
+      "item": "CLO1",
+      "value": 4,
+      "programs": [
+        "BSc",
+        "MS",
+        "PhD"
+      ],
+      "page": 1,
+      "x_mm": 159.0,
+      "y_mm": 75.86437706163194,
+      "radius_mm": 1.7
+    },
+    {
+      "item": "CLO1",
+      "value": 3,
+      "programs": [
+        "BSc",
+        "MS",
+        "PhD"
+      ],
+      "page": 1,
+      "x_mm": 169.0,
+      "y_mm": 75.86437706163194,
+      "radius_mm": 1.7
+    },
+    {
+      "item": "CLO1",
+      "value": 2,
+      "programs": [
+        "BSc",
+        "MS",
+        "PhD"
+      ],
+      "page": 1,
+      "x_mm": 179.0,
+      "y_mm": 75.86437706163194,
+      "radius_mm": 1.7
+    },
+    {
+      "item": "CLO1",
+      "value": 1,
+      "programs": [
+        "BSc",
+        "MS",
+        "PhD"
+      ],
+      "page": 1,
+      "x_mm": 189.0,
+      "y_mm": 75.86437706163194,
+      "radius_mm": 1.7
+    },
+    {
+      "item": "CLO2",
+      "value": 4,
+      "programs": [
+        "BSc",
+        "MS",
+        "PhD"
+      ],
+      "page": 1,
+      "x_mm": 159.0,
+      "y_mm": 85.14205594618056,
+      "radius_mm": 1.7
+    },
+    {
+      "item": "CLO2",
+      "value": 3,
+      "programs": [
+        "BSc",
+        "MS",
+        "PhD"
+      ],
+      "page": 1,
+      "x_mm": 169.0,
+      "y_mm": 85.14205594618056,
+      "radius_mm": 1.7
+    },
+    {
+      "item": "CLO2",
+      "value": 2,
+      "programs": [
+        "BSc",
+        "MS",
+        "PhD"
+      ],
+      "page": 1,
+      "x_mm": 179.0,
+      "y_mm": 85.14205594618056,
+      "radius_mm": 1.7
+    },
+    {
+      "item": "CLO2",
+      "value": 1,
+      "programs": [
+        "BSc",
+        "MS",
+        "PhD"
+      ],
+      "page": 1,
+      "x_mm": 189.0,
+      "y_mm": 85.14205594618056,
+      "radius_mm": 1.7
+    },
+    {
+      "item": "CLO3",
+      "value": 4,
+      "programs": [
+        "BSc",
+        "MS",
+        "PhD"
+      ],
+      "page": 1,
+      "x_mm": 159.0,
+      "y_mm": 93.13089538845486,
+      "radius_mm": 1.7
+    },
+    {
+      "item": "CLO3",
+      "value": 3,
+      "programs": [
+        "BSc",
+        "MS",
+        "PhD"
+      ],
+      "page": 1,
+      "x_mm": 169.0,
+      "y_mm": 93.13089538845486,
+      "radius_mm": 1.7
+    },
+    {
+      "item": "CLO3",
+      "value": 2,
+      "programs": [
+        "BSc",
+        "MS",
+        "PhD"
+      ],
+      "page": 1,
+      "x_mm": 179.0,
+      "y_mm": 93.13089538845486,
+      "radius_mm": 1.7
+    },
+    {
+      "item": "CLO3",
+      "value": 1,
+      "programs": [
+        "BSc",
+        "MS",
+        "PhD"
+      ],
+      "page": 1,
+      "x_mm": 189.0,
+      "y_mm": 93.13089538845486,
+      "radius_mm": 1.7
+    },
+    {
+      "item": "CLO4",
+      "value": 4,
+      "programs": [
+        "BSc",
+        "MS",
+        "PhD"
+      ],
+      "page": 1,
+      "x_mm": 159.0,
+      "y_mm": 101.11973483072917,
+      "radius_mm": 1.7
+    },
+    {
+      "item": "CLO4",
+      "value": 3,
+      "programs": [
+        "BSc",
+        "MS",
+        "PhD"
+      ],
+      "page": 1,
+      "x_mm": 169.0,
+      "y_mm": 101.11973483072917,
+      "radius_mm": 1.7
+    },
+    {
+      "item": "CLO4",
+      "value": 2,
+      "programs": [
+        "BSc",
+        "MS",
+        "PhD"
+      ],
+      "page": 1,
+      "x_mm": 179.0,
+      "y_mm": 101.11973483072917,
+      "radius_mm": 1.7
+    },
+    {
+      "item": "CLO4",
+      "value": 1,
+      "programs": [
+        "BSc",
+        "MS",
+        "PhD"
+      ],
+      "page": 1,
+      "x_mm": 189.0,
+      "y_mm": 101.11973483072917,
+      "radius_mm": 1.7
+    },
+    {
+      "item": "SO1",
+      "value": 4,
+      "programs": [
+        "BSc",
+        "MS"
+      ],
+      "page": 1,
+      "x_mm": 159.0,
+      "y_mm": 121.27231340603299,
+      "radius_mm": 1.7
+    },
+    {
+      "item": "SO1",
+      "value": 3,
+      "programs": [
+        "BSc",
+        "MS"
+      ],
+      "page": 1,
+      "x_mm": 169.0,
+      "y_mm": 121.27231340603299,
+      "radius_mm": 1.7
+    },
+    {
+      "item": "SO1",
+      "value": 2,
+      "programs": [
+        "BSc",
+        "MS"
+      ],
+      "page": 1,
+      "x_mm": 179.0,
+      "y_mm": 121.27231340603299,
+      "radius_mm": 1.7
+    },
+    {
+      "item": "SO1",
+      "value": 1,
+      "programs": [
+        "BSc",
+        "MS"
+      ],
+      "page": 1,
+      "x_mm": 189.0,
+      "y_mm": 121.27231340603299,
+      "radius_mm": 1.7
+    },
+    {
+      "item": "SO1",
+      "value": 4,
+      "programs": [
+        "PhD"
+      ],
+      "page": 1,
+      "x_mm": 159.0,
+      "y_mm": 134.15231228841145,
+      "radius_mm": 1.7
+    },
+    {
+      "item": "SO1",
+      "value": 3,
+      "programs": [
+        "PhD"
+      ],
+      "page": 1,
+      "x_mm": 169.0,
+      "y_mm": 134.15231228841145,
+      "radius_mm": 1.7
+    },
+    {
+      "item": "SO1",
+      "value": 2,
+      "programs": [
+        "PhD"
+      ],
+      "page": 1,
+      "x_mm": 179.0,
+      "y_mm": 134.15231228841145,
+      "radius_mm": 1.7
+    },
+    {
+      "item": "SO1",
+      "value": 1,
+      "programs": [
+        "PhD"
+      ],
+      "page": 1,
+      "x_mm": 189.0,
+      "y_mm": 134.15231228841145,
+      "radius_mm": 1.7
+    },
+    {
+      "item": "SO2",
+      "value": 4,
+      "programs": [
+        "BSc",
+        "MS",
+        "PhD"
+      ],
+      "page": 1,
+      "x_mm": 159.0,
+      "y_mm": 145.231151171875,
+      "radius_mm": 1.7
+    },
+    {
+      "item": "SO2",
+      "value": 3,
+      "programs": [
+        "BSc",
+        "MS",
+        "PhD"
+      ],
+      "page": 1,
+      "x_mm": 169.0,
+      "y_mm": 145.231151171875,
+      "radius_mm": 1.7
+    },
+    {
+      "item": "SO2",
+      "value": 2,
+      "programs": [
+        "BSc",
+        "MS",
+        "PhD"
+      ],
+      "page": 1,
+      "x_mm": 179.0,
+      "y_mm": 145.231151171875,
+      "radius_mm": 1.7
+    },
+    {
+      "item": "SO2",
+      "value": 1,
+      "programs": [
+        "BSc",
+        "MS",
+        "PhD"
+      ],
+      "page": 1,
+      "x_mm": 189.0,
+      "y_mm": 145.231151171875,
+      "radius_mm": 1.7
+    },
+    {
+      "item": "SO4",
+      "value": 4,
+      "programs": [
+        "BSc",
+        "MS"
+      ],
+      "page": 1,
+      "x_mm": 159.0,
+      "y_mm": 156.30999005533855,
+      "radius_mm": 1.7
+    },
+    {
+      "item": "SO4",
+      "value": 3,
+      "programs": [
+        "BSc",
+        "MS"
+      ],
+      "page": 1,
+      "x_mm": 169.0,
+      "y_mm": 156.30999005533855,
+      "radius_mm": 1.7
+    },
+    {
+      "item": "SO4",
+      "value": 2,
+      "programs": [
+        "BSc",
+        "MS"
+      ],
+      "page": 1,
+      "x_mm": 179.0,
+      "y_mm": 156.30999005533855,
+      "radius_mm": 1.7
+    },
+    {
+      "item": "SO4",
+      "value": 1,
+      "programs": [
+        "BSc",
+        "MS"
+      ],
+      "page": 1,
+      "x_mm": 189.0,
+      "y_mm": 156.30999005533855,
+      "radius_mm": 1.7
+    },
+    {
+      "item": "SO4",
+      "value": 4,
+      "programs": [
+        "PhD"
+      ],
+      "page": 1,
+      "x_mm": 159.0,
+      "y_mm": 170.99114893663196,
+      "radius_mm": 1.7
+    },
+    {
+      "item": "SO4",
+      "value": 3,
+      "programs": [
+        "PhD"
+      ],
+      "page": 1,
+      "x_mm": 169.0,
+      "y_mm": 170.99114893663196,
+      "radius_mm": 1.7
+    },
+    {
+      "item": "SO4",
+      "value": 2,
+      "programs": [
+        "PhD"
+      ],
+      "page": 1,
+      "x_mm": 179.0,
+      "y_mm": 170.99114893663196,
+      "radius_mm": 1.7
+    },
+    {
+      "item": "SO4",
+      "value": 1,
+      "programs": [
+        "PhD"
+      ],
+      "page": 1,
+      "x_mm": 189.0,
+      "y_mm": 170.99114893663196,
+      "radius_mm": 1.7
+    },
+    {
+      "item": "SO7",
+      "value": 4,
+      "programs": [
+        "BSc",
+        "MS",
+        "PhD"
+      ],
+      "page": 1,
+      "x_mm": 159.0,
+      "y_mm": 183.87114781901042,
+      "radius_mm": 1.7
+    },
+    {
+      "item": "SO7",
+      "value": 3,
+      "programs": [
+        "BSc",
+        "MS",
+        "PhD"
+      ],
+      "page": 1,
+      "x_mm": 169.0,
+      "y_mm": 183.87114781901042,
+      "radius_mm": 1.7
+    },
+    {
+      "item": "SO7",
+      "value": 2,
+      "programs": [
+        "BSc",
+        "MS",
+        "PhD"
+      ],
+      "page": 1,
+      "x_mm": 179.0,
+      "y_mm": 183.87114781901042,
+      "radius_mm": 1.7
+    },
+    {
+      "item": "SO7",
+      "value": 1,
+      "programs": [
+        "BSc",
+        "MS",
+        "PhD"
+      ],
+      "page": 1,
+      "x_mm": 189.0,
+      "y_mm": 183.87114781901042,
+      "radius_mm": 1.7
+    },
+    {
+      "item": "attendance",
+      "value": "0–25%",
+      "programs": [
+        "BSc",
+        "MS",
+        "PhD"
+      ],
+      "page": 1,
+      "x_mm": 159.0,
+      "y_mm": 199.77779243706598,
+      "radius_mm": 1.7
+    },
+    {
+      "item": "attendance",
+      "value": "25–50%",
+      "programs": [
+        "BSc",
+        "MS",
+        "PhD"
+      ],
+      "page": 1,
+      "x_mm": 169.0,
+      "y_mm": 199.77779243706598,
+      "radius_mm": 1.7
+    },
+    {
+      "item": "attendance",
+      "value": "50–75%",
+      "programs": [
+        "BSc",
+        "MS",
+        "PhD"
+      ],
+      "page": 1,
+      "x_mm": 179.0,
+      "y_mm": 199.77779243706598,
+      "radius_mm": 1.7
+    },
+    {
+      "item": "attendance",
+      "value": "75–100%",
+      "programs": [
+        "BSc",
+        "MS",
+        "PhD"
+      ],
+      "page": 1,
+      "x_mm": 189.0,
+      "y_mm": 199.77779243706598,
+      "radius_mm": 1.7
+    }
+  ]
+}

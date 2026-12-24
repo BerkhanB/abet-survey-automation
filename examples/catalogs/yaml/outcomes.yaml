@@ -1,0 +1,24 @@
+# Program Student Outcome wordings (shared across all courses in courses.yaml)
+
+BSc:
+  1: "Have an ability to identify, formulate, and solve complex engineering problems by applying principles of engineering, science, and mathematics"
+  2: "Have an ability to apply engineering design to produce solutions that meet specified needs with consideration of public health, safety, and welfare, as well as global, cultural, social, environmental, and economic factors"
+  3: "Have an ability to communicate effectively with a range of audiences"
+  4: "Have an ability to recognize ethical and professional responsibilities in engineering situations and make informed judgments"
+  5: "Have an ability to function effectively on a team whose members together provide leadership, create a collaborative and inclusive environment, establish goals, plan tasks, and meet objectives"
+  6: "Have an ability to develop and conduct appropriate experimentation, analyze and interpret data, and use engineering judgment to draw conclusions"
+  7: "Have an ability to acquire and apply new knowledge as needed, using appropriate learning strategies"
+
+MS:
+  1: "An ability to acquire fundamental scientific and mathematical knowledge required to analyze and solve advanced-level problems in mechanical engineering and related fields"
+  2: "An ability to conduct literature review, identify original contributions and propose a research plan"
+  3: "An ability to conduct independent research within their area of expertise, following a research plan and taking responsibility for strategically overcoming challenges"
+  4: "An ability to apply theoretical, computational and experimental techniques as well as information and communication technologies to solve advanced problems, contributing to the relevant literature"
+  5: "An ability to engage in effective collaborations with other engineers and researchers, and show leadership"
+  6: "An ability to critically evaluate the knowledge and skills acquired at the level of expertise in the field and demonstrate self-learning skills"
+  7: "An ability to effectively communicate research processes and results through written and oral presentations, journal articles, conference papers and patents"
+  8: "An ability to act in accordance with universal principles of ethics"
+
+PhD:
+  1: "An ability to acquire fundamental and advanced scientific and mathematical knowledge required to analyze and solve highly complex problems in mechanical engineering and related fields"
+  4: "An ability to apply and develop novel theoretical, computational, and experimental techniques, while using cutting-edge information and communication technologies to address complex problems and make significant contributions to the relevant literature"

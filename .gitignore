@@ -7,9 +7,11 @@
 /*.xlsx
 /*.xls
 /*.csv
+/*.zip
 
 # Temporary Office lock files
 ~$*
+.~lock.*
 *.tmp
 
 # Python, MATLAB, editor, and OS artifacts

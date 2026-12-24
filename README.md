@@ -45,12 +45,18 @@ Turn on optional alignment overlays and raw response measurements for both legac
 ## Project files
 
 - `run_abet.m` is the entry point. `src/` contains the shared OCR, optical/legacy extraction, and form generation functions.
-- `examples/` provides synthetic starter CSVs (`examples/course_mapping.csv`, `examples/course_overrides.csv`) to set up local `templates/` and `terms/` directories.
+- `examples/` provides a complete, anonymized starter kit: CSV mappings (`course_mapping.csv`, `course_overrides.csv`), editable Excel workbooks (`examples/source_forms/Excel/{Undergraduate,Graduate,ProgramEvaluation}`), `legacy_courses.json`, generated sample optical outputs (`examples/generated/`), and a setup guide (`examples/README.md`).
 - `templates/optical_v1/` (local, gitignored) contains the coordinate JSON files used by MATLAB.
 - `templates/source_forms/PDF/optical_v1/` (local, gitignored) contains the printable optical forms and `missing_courses.csv`.
 - `templates/source_forms/Typst/optical_v1/` (local, gitignored) contains the generated Typst sources.
 - `templates/2023/` (local, gitignored) contains the JPEG form templates and `course_mapping.csv` (see `examples/course_mapping.csv` for format). Keep the mapping and templates together. A later set can use `templates/YYYY/`, filenames such as `ABET_ME303_YYYY.jpg`, and the `TemplateVersion="YYYY"` option.
-- `templates/source_forms/Excel/` (local, gitignored) contains the editable ABET course form workbooks (and optional `legacy_courses.json` for courses without an Excel workbook). `templates/source_forms/PDF/` contains the printable forms exported from those workbooks.
+- `templates/source_forms/Excel/` (local, gitignored) contains the editable source workbooks organized into:
+  - `Undergraduate/` (`ABET_ME*_*.xlsx` with `clo` grading and `Survey` sheets)
+  - `Graduate/` (`ABET_ME*_Survey.xlsx`)
+  - `ProgramEvaluation/` (`YuksekLisansDegerlendirme.xlsx` and `DoktoraDegerlendirme.xlsx`)
+  - `legacy_courses.json` (optional definitions for courses without an Excel workbook)
+- `templates/source_forms/PDF/` contains the printable forms exported from those workbooks.
+- `Archive/` (local, gitignored) stores historical snapshots, course assessment files, exported zips, and earlier Typst pilot drafts.
 
 ## Generate optical forms
 
@@ -60,7 +66,27 @@ From the project root, with `requirements.txt` dependencies installed in Python,
 python src/generate_optical_surveys.py --all
 ```
 
-The generator reads the current course Excel forms (under `templates/source_forms/Excel/` and `templates/source_forms/Excel/Graduate/`) and the MS and PhD Etki sheets. Close any open course or MS workbook first if Excel has it locked. You can generate selected courses by passing their codes instead of `--all`.
+To try the generator immediately using the anonymized starter kit (no private files required):
+
+```powershell
+python src/generate_optical_surveys.py --examples --all
+```
+
+The generator reads the course Excel forms under `templates/source_forms/Excel/Undergraduate/` and `templates/source_forms/Excel/Graduate/` (falling back to flat `templates/source_forms/Excel/` if present) and the MS and PhD `Etki` sheets under `templates/source_forms/Excel/ProgramEvaluation/` (falling back to the project root if present). Close any open course or MS workbook first if Excel has it locked. You can generate selected courses by passing their codes instead of `--all`.
+
+Workbook filenames, subfolder names, the `Etki` sheet name, and the printed institution/department headers can be edited in the configuration block at the top of `src/generate_optical_surveys.py` or overridden via CLI flags:
+
+- `--catalog`: use a unified course catalog instead of per-course Excel forms — accepts:
+  - a single tabular Excel workbook (`course_catalog.xlsx` with `Courses`, `CLOs`, `Course_SOs`, and optional `SO_Wordings` sheets)
+  - a YAML file (`courses.yaml` with optional sibling `outcomes.yaml`) or directory containing it
+  - a CSV directory (`courses.csv`, `clos.csv`, `course_sos.csv`, and optional `outcomes.csv`)
+- `--source-dir`: custom `Excel/` root directory
+- `--ms-workbook` / `--phd-workbook`: custom paths for the MS and PhD program evaluation workbooks
+- `--effects-sheet`: worksheet name containing course-to-SO weights (default: `Etki`)
+- `--institution` / `--department`: custom header text printed on the optical forms
+- `--output-dir`: write all generated `.pdf`, `.typ`, and `.json` files into one directory
+
+See [examples/README.md](examples/README.md) for runnable starter files covering all four source formats.
 
 An SO marked in either Etki sheet appears on the combined form. SO 1 and SO 4 each have an MS row and a PhD row when included. All other SOs use one shared row. On 500-level forms, BSc students use the MS rows. The optical reader identifies the marked program first and counts the applicable rows.
 
