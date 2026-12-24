@@ -1,21 +1,41 @@
 # ABET Survey Automation
 
-MATLAB sorts scanned ABET course surveys, aligns them to the form templates, and exports response counts and averages for course learning outcomes, student outcomes, and attendance.
+MATLAB processes legacy `2023` scanned ABET course surveys, while a fast parallel Python reader processes the new `optical_v1` forms (no MATLAB license required for optical forms). Both align scans to the templates and export response counts and averages for course learning outcomes, student outcomes, and attendance.
 
 ## Requirements
 
-- **MATLAB** R2022b or newer with **Image Processing Toolbox** and **Computer Vision Toolbox** (optional **Parallel Computing Toolbox** accelerates legacy extraction).
-- **Python** 3.10 or newer with dependencies from `requirements.txt` (needed only when generating printable optical forms):
+- **Python** 3.10 or newer with dependencies from `requirements.txt` (used for generating printable optical forms **and** running the parallel `optical_v1` reader):
 
 ```powershell
 pip install -r requirements.txt
 ```
 
+- **MATLAB** R2022b or newer with **Image Processing Toolbox** and **Computer Vision Toolbox** (needed only for legacy `2023` forms via `run_abet.m`; optional **Parallel Computing Toolbox** accelerates legacy extraction).
+
 ## Process a semester
 
 1. Scan one page per TIFF at 200 DPI or higher. Use grayscale or black and white.
 2. Put individual optical TIFFs directly in `terms/2026_Fall/raw/`. For legacy forms, use a batch subfolder under `raw/` and keep each batch to one course. A batch can contain both form formats. The batch folder can use any name unique within the semester.
-3. Open this project in MATLAB and run the command below. For another semester, substitute its name. Calling `run_abet` for an empty semester creates its `raw` and `runs` folders and prints the intake path.
+
+### Optical forms (`optical_v1`) — Python (parallel, recommended)
+
+Run from the project root (substitute another semester as needed):
+
+```powershell
+python run_optical.py 2026_Fall
+```
+
+Optional flags:
+
+- `--workers N`: number of parallel worker processes (default: CPU count, capped at scan count)
+- `--debug`: write alignment overlay PNGs and per-bubble fill fraction CSVs
+- `--template-dir <path>`: custom directory of `*_Survey.json` coordinate files
+
+Any scan in a batch subfolder that is not recognized as an `optical_v1` form is marked `Review` so you can process legacy batches with MATLAB below.
+
+### Legacy forms (`2023`) — MATLAB
+
+Open this project in MATLAB and run:
 
 ```matlab
 runDir = run_abet("2026_Fall");
@@ -44,7 +64,8 @@ Turn on optional alignment overlays and raw response measurements for both legac
 
 ## Project files
 
-- `run_abet.m` is the entry point. `src/` contains the shared OCR, optical/legacy extraction, and form generation functions.
+- `run_optical.py` is the parallel Python entry point for `optical_v1` forms (`src/abet_process_optical_scans.py`).
+- `run_abet.m` is the MATLAB entry point for legacy `2023` forms (and mixed batches). `src/` contains the shared OCR, optical/legacy extraction, and form generation functions.
 - `examples/` provides a complete, anonymized starter kit: CSV mappings (`course_mapping.csv`, `course_overrides.csv`), editable Excel workbooks (`examples/source_forms/Excel/{Undergraduate,Graduate,ProgramEvaluation}`), `legacy_courses.json`, generated sample optical outputs (`examples/generated/`), and a setup guide (`examples/README.md`).
 - `templates/optical_v1/` (local, gitignored) contains the coordinate JSON files used by MATLAB.
 - `templates/source_forms/PDF/optical_v1/` (local, gitignored) contains the printable optical forms and `missing_courses.csv`.
